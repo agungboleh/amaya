@@ -11,8 +11,18 @@ export default function MoreProjectCard({ project }: MoreProjectCardProps) {
       <div className="project-card bg-white rounded-xl border border-brand-base/10 shadow-sm hover:shadow-md transition-shadow p-6 sm:p-8 flex flex-col justify-between h-full overflow-hidden">
         <div className="flex-1 flex flex-col">
           <div className="flex justify-between items-start gap-4 mb-6 shrink-0">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 shrink-0 bg-brand-base text-white flex items-center justify-center font-bold rounded">
-              {project.initials}
+            <div className="w-15 h-15 shrink-0 text-white border border-brand-base/10 flex items-center justify-center font-bold rounded overflow-hidden">
+              {project.logo ? (
+                <img
+                  src={project.logo}
+                  alt={`Logo ${project.company}`}
+                  className="w-full h-full object-contain bg-white p-1"
+                />
+              ) : (
+                <span className="w-full h-full bg-brand-base text-white flex items-center justify-center font-bold text-lg rounded">
+                  {project.initials}
+                </span>
+              )}
             </div>
             <div className="text-right">
               <span className="text-xs text-brand-base uppercase tracking-tighter">

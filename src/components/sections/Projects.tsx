@@ -10,6 +10,7 @@ export interface Project {
   description: string;
   features: string[];
   href: string;
+  logo?: string;
 }
 
 export const projects: Project[] = [
@@ -27,6 +28,7 @@ export const projects: Project[] = [
       "Integrated Call Center Module",
     ],
     href: "/projects/mead-johnson",
+    logo: "assets/projects/meadjohnson.webp",
   },
   {
     id: "santyoga-group",
@@ -42,6 +44,7 @@ export const projects: Project[] = [
       "Integrated CRM & Branch Management",
     ],
     href: "/projects/santyoga-group",
+    logo: "assets/projects/santiyoga.webp",
   },
   {
     id: "korindo-group",
@@ -57,6 +60,7 @@ export const projects: Project[] = [
       "Geolocation Workforce Management",
     ],
     href: "/projects/korindo-group",
+    logo: "assets/projects/korindo.webp",
   },
   {
     id: "jti",
@@ -72,6 +76,7 @@ export const projects: Project[] = [
       "Real-Time Geolocation Tracking",
     ],
     href: "/projects/jti",
+    logo: "assets/projects/jti.webp",
   },
   {
     id: "sinar-prapanca",
@@ -87,15 +92,13 @@ export const projects: Project[] = [
       "Direct Client Transparency",
     ],
     href: "/projects/sinar-prapanca",
+    logo: "assets/projects/sinarprapanca.webp",
   },
 ];
 
 export default function ProjectsSection() {
   return (
-    <section
-      id="projects"
-      className="py-14 md:py-20 bg-[#f7f6f3] scroll-mt-20"
-    >
+    <section id="projects" className="py-14 md:py-20 bg-[#f7f6f3] scroll-mt-20">
       <div className="max-w-container-max mx-auto px-margin-x-mobile md:px-margin-x-desktop">
         <SectionHeading
           label="Case Studies"

@@ -7,6 +7,7 @@ export interface Project {
   description: string;
   features: string[];
   href: string;
+  logo?: string;
 }
 
 export const projects: Project[] = [
@@ -24,9 +25,10 @@ export const projects: Project[] = [
       "Integrated Call Center Module",
     ],
     href: "/projects/mead-johnson",
+    logo: "/assets/projects/meadjohnson.webp",
   },
   {
-    id: "santyoga-group",
+    id: "santiyoga-group",
     initials: "SY",
     category: "Automotive / National",
     company: "SANTIYOGA",
@@ -38,7 +40,8 @@ export const projects: Project[] = [
       "Enterprise Communication Network",
       "Integrated CRM & Branch Management",
     ],
-    href: "/projects/santyoga-group",
+    href: "/projects/santiyoga-group",
+    logo: "/assets/projects/santiyoga.webp",
   },
   {
     id: "korindo-group",
@@ -54,6 +57,7 @@ export const projects: Project[] = [
       "Geolocation Workforce Management",
     ],
     href: "/projects/korindo-group",
+    logo: "/assets/projects/korindo.webp",
   },
   {
     id: "jti",
@@ -69,6 +73,7 @@ export const projects: Project[] = [
       "Real-Time Geolocation Tracking",
     ],
     href: "/projects/jti",
+    logo: "/assets/projects/jti.webp",
   },
   {
     id: "sinar-prapanca",
@@ -84,5 +89,6 @@ export const projects: Project[] = [
       "Direct Client Transparency",
     ],
     href: "/projects/sinar-prapanca",
+    logo: "/assets/projects/sinarprapanca.webp",
   },
 ];
