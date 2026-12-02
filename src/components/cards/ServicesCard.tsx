@@ -1,5 +1,5 @@
 import { IconType } from "react-icons";
-import TagService from "../ui/TagSerrvice";
+import TagService from "../ui/TagService";
 
 interface ServiceCardProps {
   number: string;

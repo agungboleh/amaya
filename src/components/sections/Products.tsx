@@ -31,7 +31,7 @@ export default function ProductsSection() {
                       <button
                         key={prod.id}
                         onClick={() => setActiveTab(prod.id)}
-                        className={`px-4 py-2 rounded-full text-xs font-semibold transition-all ${
+                        className={`px-6 py-2 rounded-full text-sm font-bold transition-all ${
                           activeTab === prod.id
                             ? "bg-brand-red text-white shadow-sm"
                             : "bg-brand-base/5 text-brand-base/70 hover:bg-brand-base/10"
