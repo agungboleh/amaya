@@ -4,8 +4,26 @@ import MoreProjectCard from "../cards/MoreProjectCard";
 interface ProjectsMoreProps {
   excludeId?: string;
 }
+
 export default function ProjectsMore({ excludeId }: ProjectsMoreProps) {
-  const filtered = projects.filter((p) => p.id !== excludeId).slice(0, 4);
+  const normalizedId = excludeId?.trim().toLowerCase();
+
+  const currentIndex = projects.findIndex(
+    (p) =>
+      p.id.toLowerCase() === normalizedId ||
+      p.href.toLowerCase().endsWith(`/${normalizedId}`)
+  );
+
+  const orderedProjects =
+    currentIndex !== -1
+      ? [
+          ...projects.slice(currentIndex + 1),
+          ...projects.slice(0, currentIndex),
+        ]
+      : projects;
+
+  const filtered = orderedProjects.slice(0, 4);
+
   return (
     <section className="py-20 bg-[#f7f6f3] border-t border-b border-brand-base/5">
       <div className="max-w-container-max mx-auto px-margin-x-mobile md:px-margin-x-desktop">

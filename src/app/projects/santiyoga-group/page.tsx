@@ -22,7 +22,7 @@ export default function SantyogaGroupPage() {
       <Navbar />
       <main>
         <ProjectHero
-          client="Santyoga Group"
+          client="Santi yoga Group"
           title="End-to-End Dealership Ecosystem & AI Integration"
           description="National dealer network transformation through microservices architecture implementation and artificial intelligence (AI) integration to unify sales operations, after-sales service, and inventory management."
           imageSrc="https://lh3.googleusercontent.com/aida-public/AB6AXuAEfOl3232C-mj91NXrbTGiycbWFH-ld7wlEM39T0hh1zxK0xHVs-6Er8MphmSiVGDdEoRbLmLIPfxJUHHMe8cCyjybvZTy3TItCEayIqb9JuzcBbo0-3ilp1dRTnlrxLaqGSZ0fHK5OeknQKyFLkIAAyohNf3UVbk1nc-QQynRjy-DNUBh_BMvzTXnhyh9pfVuK_FAsLBBLu-iMe3a69l6nyE4TyaoGVUrWf1TwAfmDfQrLNqXRrm8jY3wNVNrERT3qv8R0ctvlLkA"
@@ -66,7 +66,7 @@ export default function SantyogaGroupPage() {
           imageAlt="Implementation Architecture"
           imagePosition="right"
         />
-        <ProjectsMore excludeId="santyoga-group" />
+        <ProjectsMore excludeId="santiyoga-group" />
       </main>
       <Footer />
     </>

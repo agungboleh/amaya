@@ -31,10 +31,10 @@ export const projects: Project[] = [
     logo: "assets/projects/meadjohnson.webp",
   },
   {
-    id: "santyoga-group",
+    id: "santiyoga-group",
     initials: "SY",
     category: "Automotive / National",
-    company: "SANTIYOGA",
+    company: "SANTI YOGA",
     title: "End-to-End Dealership Ecosystem & AI Integration",
     description:
       "Architecting a robust digital infrastructure for a national distributor. We seamlessly unified their headquarters and 21 branches into a secure, high-performance communication platform.",
@@ -43,7 +43,7 @@ export const projects: Project[] = [
       "Enterprise Communication Network",
       "Integrated CRM & Branch Management",
     ],
-    href: "/projects/santyoga-group",
+    href: "/projects/santiyoga-group",
     logo: "assets/projects/santiyoga.webp",
   },
   {
